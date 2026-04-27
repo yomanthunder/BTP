@@ -1,0 +1,8 @@
+fastapi==0.136.0
+uvicorn[standard]
+python-dotenv==1.2.0
+pydantic==2.13.0
+pyserial==3.5
+httpx==0.28.1
+pydantic-settings==2.14.0
+SQLAlchemy==2.0.0
